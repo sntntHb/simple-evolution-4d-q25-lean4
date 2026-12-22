@@ -1,0 +1,28 @@
+{
+  "title": "Complete Classification of Four-Dimensional Simple Evolution Algebras over Arbitrary Fields (Lean 4)",
+  "description": "<p>This work completely resolves Question 25 (Simple evolution algebras) of I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em>, <code>arXiv:2610.22248</code> (October 2026; <code>FORM-20857</code>). Question 25 asks to classify all four-dimensional simple evolution algebras over arbitrary fields K, without restricting characteristic, finiteness, or algebraic closure (including 𝔽₂).</p><p>For a 4D evolution K-algebra A = E₄(K, M) with natural basis {e₀, e₁, e₂, e₃} and support digraph Γ(M), we formally establish the complete classification: the simplicity criterion (perfectness A² = A, equivalently det M ≠ 0, and strong connectivity of Γ(M)), natural-basis rigidity, the realizability dichotomy over |K| ≥ 3 versus 𝔽₂, period divisibility, a universal Smith Normal Form (SNF) diagonal-orbit moduli theorem, and a universal diagonal automorphism theorem for strongly connected digraphs. Partitioning realizable strongly connected digraphs by period yields the complete classification of Family I (the 4-cycle C₄), the exhaustive 6-graph classification of Family II (period 2), and the loopless non-unimodular-minor obstruction and free parametrization for Family III (period 1).</p><p>Verified in <code>SimpleEvolution4D.lean</code> (2,861 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only <code>[propext, Classical.choice, Quot.sound]</code>. An independent stdlib-only script (<code>verify_all.py</code>) audits the Lean build, enumerates all 2¹⁶ = 65,536 four-vertex digraphs to verify SNF(E_Γ) = (1, 1, 1, 2^d − 1) on all 1,100 realizable graphs, and cross-checks Period-2 normal forms. GitHub: https://github.com/sntntHb/simple-evolution-4d-q25-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "simple algebras",
+    "directed graphs",
+    "Smith normal form",
+    "classification",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

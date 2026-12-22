@@ -1,6 +1,6 @@
 # Complete Classification of Four-Dimensional Simple Evolution Algebras over Arbitrary Fields
 
-[![unsolved-science PR #5027](https://img.shields.io/badge/unsolved--science-PR%20%235027-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5027)
+[![unsolved-science PR #5027](https://img.shields.io/badge/unsolved--science-PR%20%235027-blue)](https://github.com/Okidoki9903/unsolved-science/pull/5027) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543316.svg)](https://doi.org/10.5281/zenodo.25543316)
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -26,3 +26,9 @@ python verify_all.py
 ```
 
 Expected output ends with `ALL CHECKS PASSED`.
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543316](https://doi.org/10.5281/zenodo.25543316)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543315](https://doi.org/10.5281/zenodo.25543315)
+- **Zenodo Record:** https://zenodo.org/record/25543316

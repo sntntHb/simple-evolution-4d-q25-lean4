@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Complete Classification of Four-Dimensional Simple Evolution Algebras over Arbitrary Fields (Lean 4)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/simple-evolution-4d-q25-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25543316"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25543316"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25543315"
+    description: "Zenodo concept DOI (all versions)"
